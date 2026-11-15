@@ -14,8 +14,6 @@
     pkgs.chromium
     pkgs.firefox
     pkgs.fuzzel
-    pkgs.gcc
-    pkgs.gnumake
     pkgs.imv
     pkgs.libnotify
     pkgs.mpv
