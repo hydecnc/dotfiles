@@ -9,23 +9,25 @@
     ./modules/neovim.nix
   ];
 
-  home.packages = [
-    pkgs.brightnessctl
-    pkgs.chromium
-    pkgs.firefox
-    pkgs.fuzzel
-    pkgs.imv
-    pkgs.libnotify
-    pkgs.mpv
-    pkgs.playerctl
-    pkgs.prismlauncher
-    pkgs.taskwarrior3
-    pkgs.thunar
-    pkgs.tumbler
-    pkgs.typst
-    pkgs.unzip
-    pkgs.waywall
-    pkgs.xwayland-satellite # xwayland support
+  home.packages = with pkgs; [
+    brightnessctl
+    chromium
+    distrobox
+    firefox
+    fuzzel
+    imv
+    libnotify
+    mpv
+    playerctl
+    prismlauncher
+    taskwarrior3
+    thunar
+    tig
+    tumbler
+    typst
+    unzip
+    waywall
+    xwayland-satellite # xwayland support
   ];
 
   home.pointerCursor = {
@@ -112,6 +114,8 @@
         unlock = display "on";
       };
     };
+
+  services.batsignal.enable = true;
 
   programs.foot = {
     enable = true;
