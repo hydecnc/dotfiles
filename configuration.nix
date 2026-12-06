@@ -10,7 +10,10 @@
   ];
 
   # Bootloader
-  boot.loader.systemd-boot.enable = true;
+  boot.loader.limine = {
+    enable = true;
+    secureBoot.enable = true;
+  };
   boot.loader.efi.canTouchEfiVariables = true;
 
   # Use latest kernel
@@ -143,6 +146,7 @@
     dnsmasq
     pure-prompt
     qemu
+    sbctl
   ];
 
   programs.zsh = {
