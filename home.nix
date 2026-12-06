@@ -19,6 +19,7 @@
     libnotify
     mpv
     playerctl
+    podman-compose
     prismlauncher
     taskwarrior3
     thunar
