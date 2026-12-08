@@ -47,6 +47,7 @@
       go
       gopls
       lua-language-server
+      nixd
       tinymist
       typescript
 
