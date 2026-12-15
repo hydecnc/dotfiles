@@ -229,13 +229,12 @@
   # Enable the OpenSSH daemon.
   # services.openssh.enable = true;
 
+  nix.optimise.automatic = true;
   nix.gc = {
     automatic = true;
     dates = "weekly";
-    persistent = true;
-    options = "--delete-older-than 15d";
+    options = "--delete-older-than 30d";
   };
-  nix.settings.auto-optimise-store = true;
   nix.settings.experimental-features = [
     "nix-command"
     "flakes"
