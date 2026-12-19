@@ -1,3 +1,5 @@
+vim.lsp.inlay_hint.enable(true)
+
 vim.lsp.enable 'basedpyright'
 vim.lsp.enable 'biome'
 vim.lsp.enable 'clangd'
@@ -8,4 +10,8 @@ vim.lsp.enable 'ruff'
 vim.lsp.enable 'tinymist'
 vim.lsp.enable 'tsc'
 
-vim.lsp.inlay_hint.enable(true)
+vim.filetype.add {
+  extension = {
+    sage = 'python',
+  },
+}

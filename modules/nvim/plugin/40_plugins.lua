@@ -24,6 +24,7 @@ require('mini.extra').setup()
 require('mini.files').setup()
 require('mini.icons').setup()
 require('mini.pick').setup()
+require('mini.statusline').setup()
 require('mini.surround').setup()
 local ai = require 'mini.ai'
 ai.setup {

@@ -189,10 +189,6 @@
 
   # Install libvirtd, QEMU, and Podman
   virtualisation = {
-    # TODO: remove virtualbox when unnecessary
-    virtualbox = {
-      host.enable = true;
-    };
     libvirtd = {
       enable = true;
       qemu.vhostUserPackages = with pkgs; [ virtiofsd ];
@@ -207,8 +203,6 @@
 
   programs.virt-manager.enable = true;
   systemd.tmpfiles.rules = [ "L+ /var/lib/qemu/firmware - - - - ${pkgs.qemu}/share/qemu/firmware" ];
-  # TODO: remove virtualbox when unnecessary
-  users.extraGroups.vboxusers.members = [ "arete" ];
 
   # Configure OpenVPN
   services.openvpn.servers = {
