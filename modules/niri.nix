@@ -16,6 +16,9 @@
           scroll-factor = 0.3;
           click-method = "clickfinger";
         };
+        mouse = {
+          accel-speed = 0;
+        };
       };
 
       cursor = {

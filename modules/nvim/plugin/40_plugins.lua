@@ -18,6 +18,8 @@ vim.cmd.colorscheme 'kanagawa'
 -- setup must be called before loading
 vim.cmd 'colorscheme kanagawa'
 
+vim.treesitter.language.register('python', 'sage')
+
 require('mini.align').setup()
 require('mini.diff').setup()
 require('mini.extra').setup()
